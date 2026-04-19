@@ -1,0 +1,10 @@
+{
+  "id": "local:message-signature",
+  "name": "Message signature",
+  "description": "Adds a model/agent prefix to outbound messages.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

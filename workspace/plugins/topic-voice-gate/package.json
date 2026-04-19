@@ -1,0 +1,8 @@
+{
+  "name": "topic-voice-gate",
+  "version": "1.0.0",
+  "main": "index.js",
+  "openclaw": {
+    "plugin": true
+  }
+}

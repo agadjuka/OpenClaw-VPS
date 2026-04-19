@@ -1,0 +1,10 @@
+{
+  "id": "local:topic-voice-gate",
+  "name": "Topic voice-only gate",
+  "description": "For selected Telegram forum topics, only voice messages reach the agent; plain text is dropped before the model.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

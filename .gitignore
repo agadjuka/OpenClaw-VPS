@@ -1,0 +1,28 @@
+# Secrets and machine-local config
+.env
+credentials/
+openclaw.json
+openclaw.json.bak*
+openclaw.json.save
+exec-approvals.json
+identity/device-auth.json
+devices/paired.json
+
+# Runtime / logs
+*.log
+logs/
+gateway.log
+delivery-queue/
+update-check.json
+
+# Agent chat sessions and OAuth state
+agents/**/sessions/
+agents/**/agent/auth-*.json
+
+# Local caches and uploads
+memory/
+media/
+telegram/
+
+# Optional nested git under workspace (re-init locally if needed)
+workspace/.git/

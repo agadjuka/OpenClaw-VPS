@@ -1,0 +1,14 @@
+{
+  "main": {
+    "name": "Кло",
+    "emoji": "🦀"
+  },
+  "coder": {
+    "name": "Кодер",
+    "emoji": "🧑‍💻"
+  },
+  "note_taker": {
+    "name": "Заметчик",
+    "emoji": "📝"
+  }
+}

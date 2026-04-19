@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "541f2382-1c9b-4e37-a696-c71262fd3ad8",
+      "name": "send-lineup",
+      "enabled": true,
+      "createdAtMs": 1776517662819,
+      "updatedAtMs": 1776541303260,
+      "schedule": {
+        "kind": "cron",
+        "expr": "41 19 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "bash /root/.openclaw/scripts/match-reminder.sh"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "last"
+      },
+      "state": {
+        "nextRunAtMs": 1776627660000,
+        "lastRunAtMs": 1776541260019,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 43241,
+        "lastError": "Delivering to Telegram requires target <chatId>",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    }
+  ]
+}
